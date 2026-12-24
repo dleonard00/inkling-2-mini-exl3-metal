@@ -146,7 +146,7 @@ async def run_all(args):
         h = (await cl.get(f"{url}/health", timeout=10.0)).json()
         ms = (await cl.get(f"{url}/v1/models", timeout=10.0)).json()
         model_ids = [m["id"] for m in ms.get("data", [])]
-        model = args.model or (model_ids[0] if model_ids else "Inkling-2-Mini")
+        model = args.model or (model_ids[0] if model_ids else "inkling-2-mini-exl3-liberated")
         print(f"[1/8] Cold start: {cold_start_s:.2f}s | RSS={rss_start:.2f} GiB | swap={swap_start:.1f} MB | models={model_ids}", flush=True)
 
         # Warmup
@@ -314,9 +314,9 @@ async def run_all(args):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--port", type=int, default=8001)
-    ap.add_argument("--model", default="Inkling-2-Mini")
-    ap.add_argument("--label", default="inkling2-mini-official-metal")
+    ap.add_argument("--port", type=int, default=8021)
+    ap.add_argument("--model", default="inkling-2-mini-exl3-liberated")
+    ap.add_argument("--label", default="inkling-2-mini-exl3-metal")
     ap.add_argument("--no-start", action="store_true")
     ap.add_argument("--out", default="qual_result.json")
     asyncio.run(run_all(ap.parse_args()))
