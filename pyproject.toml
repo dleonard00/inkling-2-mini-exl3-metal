@@ -1,0 +1,10 @@
+[project]
+name = "inkling-2-mini-exl3-metal"
+version = "0.2.0"
+description = "Tuned Apple Metal 4 + NAX TensorFold runtime wrapper, patches, and qualification gate for Inkling-2-Mini EXL3 Liberated"
+requires-python = ">=3.11"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "httpx>=0.28.0",
+]

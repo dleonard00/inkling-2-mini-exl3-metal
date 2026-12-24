@@ -1,0 +1,39 @@
+# Local build outputs, toolchains, and upstream checkout
+bin/
+lib/
+tools/
+TensorFold/
+build/
+*.metallib
+*.dylib
+*.o
+*.a
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime logs, PIDs, caches, benchmark scratch & local overrides
+logs/
+cache/
+*.pid
+*.log
+.env
+.env.*
+exl3_*.json
+
+# Model weights & large binary assets
+*.safetensors
+*.bin
+*.gguf
+*.npz
+*.pt
+*.pth
+*.onnx
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
